@@ -1,10 +1,12 @@
+
+
 #  V Terminal Applications
 
 A **professional collection of high-quality terminal applications** written in V, designed for productivity, learning, and daily use. Each application is **self-contained**, **tested**, and **almost production-ready**.
 
 ## Installation Script
 
-The installation script provides a convenient way to set up the V Terminal Applications on your system. It automates the process of installing the V programming language, cloning the repository, building each application, and placing the executables in your `~/bin` directory for easy access.
+The installation script provides a convenient way to set up the V Terminal Applications on your system. It automates the process of temporarily installing the V programming language, cloning the repository, building each application, and placing the executables in your `~/bin` directory for easy access.
 
 ### Quick Install (Automated)
 
